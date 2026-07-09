@@ -4,7 +4,8 @@
 - Funnel: TOFU
 - ICP: Decision-maker (Founder/Co-Founder/MD)
 - Angle: LinkedIn is now the second most-cited domain by LLMs in Google AI Overviews and ChatGPT — meaning buyers are getting AI-curated shortlists before a human ever opens a browser tab. Founders who haven't invested in native LinkedIn thought leadership are being invisible to the very buyers researching them, creating an urgency to treat LinkedIn content as GEO (Generative Engine Optimization) — not just brand-building.
-- Status: UNUSED
+- Status: USED
+- Post Date: 2026-07-09
 
 ---
 
