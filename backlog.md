@@ -4,7 +4,7 @@
 - Funnel: MOFU
 - ICP: Champion (Head of Marketing / Growth Manager)
 - Angle: That suspiciously high ROAS in your Meta account? Break it down by audience segment — new vs. warm vs. existing customers. If more than 50% of attributed revenue comes from people who already knew you, the ad is a retention play disguised as acquisition. Founders who scale that ad kill their account because Meta runs out of existing customers to harvest. The post teaches a 4-step diagnostic that reveals what your cold-traffic ROAS actually is — and what it means for your next budget decision.
-- Status: UNUSED
+- Status: USED
 
 ---
 
